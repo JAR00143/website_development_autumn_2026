@@ -1,1 +1,2 @@
 WS_05 folder structure.
+* **Task 3: Use Media Queries** – Created a `.media-query-box` element whose background color dynamically switches between `lightblue` (viewports `601px` and wider) and `lightcoral` (viewports `600px` and narrower) using CSS media queries.
