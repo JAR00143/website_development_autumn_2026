@@ -183,8 +183,9 @@ body {
             .responsive-box {
                 background-color: lightseagreen;
             }}
-            
+
 .responsive-image {
     max-width: 100%;
+    max-width: 300px;
     height: auto;
 }
