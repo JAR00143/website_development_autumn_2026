@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First HTML Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1 style="color: blue;">Welcome to Janne's Page</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>This is a paragraph.</p>
+            <p><a href="https://www.laurea.fi">Visit Laurea</a>.</p>
+            <img src="JanneRita.JPG" alt="omakuva" style="width: 300px; height: auto;">
+
+            <h2 style="font-size: 20px;">My most hated things</h2>
+            <ol>
+                <li>Orientering</li>
+                <li>Cross country skiing</li>
+                <li>Taekwondo poomse</li>
+            </ol>
+            
+            <h2>My hobbies</h2>
+            <ul>
+                <li>Taekwondo</li>
+                <li>Stunts</li>
+                <li>biking</li>
+            </ul>
+        </section>
+
+        <section id="courses">
+            <h2>Opinnot</h2>
+            <table>
+                <tr>
+                    <th>Kurssi</th>
+                    <th>Opintopisteet</th>
+                </tr>
+                <tr>
+                    <td>Web-development</td>
+                    <td>5 op</td>
+                </tr>
+                <tr>
+                    <td>Kyberturvallisuuden perusteet</td>
+                    <td>2 op</td>
+                </tr>
+                <tr>
+                    <td>Python-ohjelmointi</td>
+                    <td>5 op</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Ota yhteyttä</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+
+        <section id="ws03">
+            <h2>CSS-harjoitukset</h2>
+            <div class="content-box">
+                <h3>Sample Heading</h3>
+                <p>This is a sample paragraph inside a div element.</p>
+            </div>
+
+            <button class="transition-button">Hover me</button>
+            <div class="animation-box"></div>
+
+            <ul class="pseudo-list">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+            </ul>
+
+            <img src="JanneRita.JPG" alt="Sample Image" class="filter-image">
+
+            <blockquote class="quote">
+                This is a sample quote.
+            </blockquote>
+        </section>
+
+        <section id="grid">
+            <h2>Grid Layout</h2>
+            <div class="grid-container">
+                <div class="grid-item">1</div>
+                <div class="grid-item">2</div>
+                <div class="grid-item">3</div>
+                <div class="grid-item">4</div>
+                <div class="grid-item">5</div>
+                <div class="grid-item">6</div>
+            </div>
+        </section>
+
+        <section id="flexbox">
+            <h2>Flexbox Layout</h2>
+            <div class="flex-container">
+                <div class="box">Box 1</div>
+                <div class="box">Box 2</div>
+                <div class="box">Box 3</div>
+            </div>
+        </section>
+        <section id="media-queries">
+            <h2>Media Queries</h2>
+            <div class="responsive-box">Resize the window to see the effect</div>
+        </section>
+        <section id="responsive-layout">
+            <h2>Responsive Layout</h2>
+            <div class="responsive-container">
+                <div class="column">Column 1</div>
+                <div class="column">Column 2</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright 2026 - Janne Rita</p>
+    </footer>
+
+</body>
+</html>
