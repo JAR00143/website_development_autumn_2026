@@ -1,2 +1,8 @@
-WS_05 folder structure.
-* **Task 3: Use Media Queries** – Created a `.media-query-box` element whose background color dynamically switches between `lightblue` (viewports `601px` and wider) and `lightcoral` (viewports `600px` and narrower) using CSS media queries.
+## Workshop 5: Responsive Design
+
+Implemented mobile-friendly layout patterns using flexible containers, media queries, and adaptive media rules.
+
+* **Task 1: Create a Responsive Layout** 
+* **Task 2: Add a Responsive Image**
+* **Task 3: Use Media Queries** 
+* **Task 4: Create a Responsive Navigation Bar** 
