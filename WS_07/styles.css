@@ -1,0 +1,105 @@
+/* Pehmeä ankkurivieritys */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Perusasetukset ja yhtenäinen väripaletti */
+:root {
+    --tkd-navy: #0f2537;
+    --tkd-red: #c8102e;
+    --tkd-light: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #212529;
+    line-height: 1.6;
+}
+
+/* Navigaatiopalkin korostus */
+.navbar-custom {
+    background-color: var(--tkd-navy);
+}
+
+.navbar-custom .nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* Kiinteän navigaatiopalkin huomiointi ankkurilinkissä */
+#osa-alueet {
+    scroll-margin-top: 70px;
+}
+
+/* Hero-osio etusivulla */
+.hero-section {
+    background: linear-gradient(135deg, var(--tkd-navy) 0%, #1d3f5e 100%);
+    color: #ffffff;
+    padding: 4rem 0;
+}
+
+/* CSS-efekti 1: Korttien ja galleriakuvien sulava hover-siirtymä (transition) */
+.tkd-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.tkd-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+}
+
+.gallery-img {
+    transition: transform 0.35s ease, filter 0.35s ease;
+    object-fit: cover;
+    height: 240px;
+    width: 100%;
+}
+
+.gallery-img:hover {
+    transform: scale(1.03);
+    filter: brightness(1.08);
+}
+
+/* CSS-efekti 2: @keyframes-animaatio pääpainikkeelle */
+@keyframes pulseBorder {
+    0% {
+        box-shadow: 0 0 0 0 rgba(200, 16, 46, 0.6);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(200, 16, 46, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(200, 16, 46, 0);
+    }
+}
+
+.btn-tkd {
+    background-color: var(--tkd-red);
+    border-color: var(--tkd-red);
+    color: #ffffff;
+    animation: pulseBorder 2.5s infinite;
+}
+
+.btn-tkd:hover {
+    background-color: #a00d24;
+    border-color: #a00d24;
+    color: #ffffff;
+}
+
+/* Karusellin kuvien tasakorkeus */
+.carousel-item img {
+    height: 450px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 260px;
+    }
+}
+
+footer {
+    background-color: var(--tkd-navy);
+    color: #ffffff;
+}
