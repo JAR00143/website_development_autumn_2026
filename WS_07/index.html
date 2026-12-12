@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Taekwondo – Historia ja lajiesittely</title>
+    <title>Galleria – Taekwondo</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 
     <!-- Navigaatio -->
     <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
@@ -18,130 +18,77 @@
             </button>
             <div class="collapse navbar-collapse" id="mainNav">
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Etusivu &amp; Historia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Etusivu &amp; Historia</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#osa-alueet">Osa-alueet</a></li>
-                    <li class="nav-item"><a class="nav-link" href="gallery.html">Galleria</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="gallery.html">Galleria</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <!-- Hero-osio -->
-    <header class="hero-section">
+    <main class="py-5">
         <div class="container">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-6">
-                    <span class="badge bg-danger mb-2">Korealainen kamppailulaji</span>
-                    <h1 class="display-4 fw-bold">Taekwondo – Jalan ja käden tie</h1>
-                    <p class="lead my-3">Monipuolinen kamppailu- ja olympialaji, joka yhdistää nopeat potkutekniikat, tarkat liikesarjat, taktisen ottelun ja voimakkaan murskauksen.</p>
-                    <a href="index.html#osa-alueet" class="btn btn-tkd btn-lg">Tutustu osa-alueisiin</a>
+            <h1 class="text-center fw-bold mb-2">Taekwondo-kuvagalleria</h1>
+            <p class="text-center text-muted mb-4">Selaa kuvia nuolista tai tutustu alla olevaan ruudukkoon.</p>
+
+            <!-- Karuselli -->
+            <div id="tkdCarousel" class="carousel slide tkd-carousel mx-auto shadow rounded overflow-hidden mb-5">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#tkdCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Kuva 1"></button>
+                    <button type="button" data-bs-target="#tkdCarousel" data-bs-slide-to="1" aria-label="Kuva 2"></button>
+                    <button type="button" data-bs-target="#tkdCarousel" data-bs-slide-to="2" aria-label="Kuva 3"></button>
+                    <button type="button" data-bs-target="#tkdCarousel" data-bs-slide-to="3" aria-label="Kuva 4"></button>
                 </div>
-                <div class="col-lg-6">
-                    <img src="High_kick_frontpage.jpeg" alt="Taekwondoharjoittelija tekemässä korkeaa potkua" class="img-fluid rounded shadow">
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/tkd1.jpg" class="d-block w-100" alt="Taekwondo-kuva 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/tkd2.jpg" class="d-block w-100" alt="Taekwondo-kuva 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/tkd3.jpg" class="d-block w-100" alt="Taekwondo-kuva 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/tkd4.jpg" class="d-block w-100" alt="Taekwondo-kuva 4">
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#tkdCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Edellinen kuva</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#tkdCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Seuraava kuva</span>
+                </button>
+            </div>
+
+            <!-- Kuvaruudukko kaikille ladatuille kuville -->
+            <div class="row g-4">
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card tkd-card overflow-hidden">
+                        <img src="images/tkd1.jpg" class="gallery-img" alt="Taekwondo-harjoituskuva 1">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card tkd-card overflow-hidden">
+                        <img src="images/tkd2.jpg" class="gallery-img" alt="Taekwondo-harjoituskuva 2">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card tkd-card overflow-hidden">
+                        <img src="images/tkd3.jpg" class="gallery-img" alt="Taekwondo-harjoituskuva 3">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card tkd-card overflow-hidden">
+                        <img src="images/tkd4.jpg" class="gallery-img" alt="Taekwondo-harjoituskuva 4">
+                    </div>
                 </div>
             </div>
         </div>
-    </header>
-
-    <main>
-        <!-- Historia-osio -->
-        <section id="historia" class="py-5">
-            <div class="container">
-                <div class="row g-5 align-items-center">
-                    <div class="col-md-7">
-                        <h2 class="fw-bold mb-3">Taekwondon historia</h2>
-                        <p>Taekwondon juuret ulottuvat Korean niemimaan muinaisiin kamppailutaitoihin, kuten <em>taekkyoniin</em> ja kolmen kuningaskunnan ajan soturikoulutukseen. Nykymuotonsa laji sai 1940- ja 1950-luvuilla, kun korealaiset kamppailulajikoulut (<em>kwanit</em>) yhdistivät oppejaan.</p>
-                        <p>Nimi <strong>Taekwondo</strong> otettiin virallisesti käyttöön vuonna 1955 kenraali Choi Hong-hin johdolla. Sana muodostuu kolmesta osasta: <strong>Tae</strong> (jalka/potku), <strong>Kwon</strong> (nyrkki/lyönti) ja <strong>Do</strong> (tie/elämäntapa).</p>
-                        <p>Laji levisi nopeasti ympäri maailmaa. Maailman Taekwondoliitto (nykyinen <em>World Taekwondo</em>) perustettiin vuonna 1973, ja Sydneyn kisoista 2000 lähtien taekwondo on ollut virallinen olympialaji.</p>
-                    </div>
-                    <div class="col-md-5">
-                        <div class="card tkd-card p-3 bg-light">
-                            <h3 class="h5 fw-bold mb-3">Vyöarvot (Kup &amp; Dan)</h3>
-                            <table class="table table-sm table-striped mb-0">
-                                <thead>
-                                    <tr>
-                                        <th>Vyön väri</th>
-                                        <th>Arvo</th>
-                                        <th>Symboliikka</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>Valkoinen</td>
-                                        <td>10. kup</td>
-                                        <td>Viattomuus, uuden alku</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Keltainen</td>
-                                        <td>8. kup</td>
-                                        <td>Maa, johon siemen kylvetään</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Vihreä</td>
-                                        <td>6. kup</td>
-                                        <td>Kasvu ja taitojen kehittyminen</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Sininen</td>
-                                        <td>4. kup</td>
-                                        <td>Taivas, jota kohti tähdätään</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Punainen</td>
-                                        <td>2. kup</td>
-                                        <td>Varoitus ja hallinnan tarve</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Musta</td>
-                                        <td>1.–9. dan</td>
-                                        <td>Kypsyys ja mestaruus</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Lajin pääosa-alueet (Kortit) -->
-        <section id="osa-alueet" class="py-5 bg-light">
-            <div class="container">
-                <h2 class="text-center fw-bold mb-4">Lajin kolme keskeistä osa-aluetta</h2>
-                <div class="row g-4">
-                    <div class="col-md-4">
-                        <div class="card tkd-card h-100">
-                            <img src="Poomsae.jpeg" class="card-img-top" alt="Taekwondon liikesarja poomsae">
-                            <div class="card-body d-flex flex-column">
-                                <h3 class="card-title h5 fw-bold">Liikesarjat (Poomsae)</h3>
-                                <p class="card-text">Ennalta määrättyjä torjunta-, lyönti- ja potkusarjoja kuvitteellisia vastustajia vastaan. Kehittää tasapainoa, tarkkuutta ja hengitystekniikkaa.</p>
-                                <a href="disciplines.html#liikesarjat" class="btn btn-outline-dark mt-auto">Lue lisää</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="card tkd-card h-100">
-                            <img src="Sparring.jpeg" class="card-img-top" alt="Taekwondo-ottelu">
-                            <div class="card-body d-flex flex-column">
-                                <h3 class="card-title h5 fw-bold">Ottelu (Kyorugi)</h3>
-                                <p class="card-text">Vauhdikas täyskontaktiottelu, jossa pisteitä kerätään vartaloon ja päähän osuvilla potkuilla sekä vartalolyönneillä suojavarusteet päällä.</p>
-                                <a href="disciplines.html#ottelu" class="btn btn-outline-dark mt-auto">Lue lisää</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="card tkd-card h-100">
-                            <img src="Breaking.jpeg" class="card-img-top" alt="Taekwondon murskausnäytös">
-                            <div class="card-body d-flex flex-column">
-                                <h3 class="card-title h5 fw-bold">Murskaus (Kyokpa)</h3>
-                                <p class="card-text">Tekniikan puhtauden, nopeuden ja keskittymisen mittari, jossa murretaan lautoja tai tiiliä tarkasti kohdistetuilla potkuilla ja lyönneillä.</p>
-                                <a href="disciplines.html#murskaus" class="btn btn-outline-dark mt-auto">Lue lisää</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
     </main>
 
     <footer class="py-4 mt-auto">
