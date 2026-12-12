@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osa-alueet – Taekwondo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Navigaatio -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">TAEKWONDO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Avaa valikko">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Etusivu &amp; Historia</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html#osa-alueet">Osa-alueet</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Galleria</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-5">
+        <div class="container">
+            <h1 class="fw-bold mb-5">Taekwondon osa-alueet</h1>
+
+            <!-- Liikesarjat -->
+            <section id="liikesarjat" class="row g-4 align-items-center mb-5 pb-4 border-bottom">
+                <div class="col-md-5">
+                    <img src="images/Poomsae.jpeg" class="img-fluid rounded shadow" alt="Taekwondon liikesarja poomsae">
+                </div>
+                <div class="col-md-7">
+                    <h2 class="fw-bold mb-3">Liikesarjat (Poomsae)</h2>
+                    <p>Liikesarjat ovat ennalta määriteltyjä torjuntojen, lyöntien, potkujen ja asentojen yhdistelmiä, jotka suoritetaan kuvitteellisia vastustajia vastaan määrätyn liikekaavion mukaisesti. Ne toimivat perustekniikan harjoittelumuotona ja kuuluvat vyökoevaatimuksiin.</p>
+                    <p class="mb-0">World Taekwondo -linjassa värivöillä harjoitellaan kahdeksaa <em>Taegeuk</em>-sarjaa ja mustilla vöillä ylempiä sarjoja (esimerkiksi <em>Koryo</em> ja <em>Keumgang</em>). Kilpailuissa arvioidaan teknistä puhtautta, tasapainoa, nopeuden ja voiman vaihtelua sekä rytmiä.</p>
+                </div>
+            </section>
+
+            <!-- Ottelu -->
+            <section id="ottelu" class="row g-4 align-items-center mb-5 pb-4 border-bottom">
+                <div class="col-md-5 order-md-2">
+                    <img src="images/Sparring.jpeg" class="img-fluid rounded shadow" alt="Taekwondo-ottelu kyorugi">
+                </div>
+                <div class="col-md-7 order-md-1">
+                    <h2 class="fw-bold mb-3">Ottelu (Kyorugi)</h2>
+                    <p>Kyorugi on täyskontaktiottelumuoto, jossa käytetään päänsuojaa, rintapanssaria (<em>hogu</em>), käsi- ja säärisuojia, jalkapöytäsuojia, hammassuojia sekä alasuojia. Kilpailuissa osumat tunnistetaan yleensä elektronisen pistejärjestelmän ja tuomarien avulla.</p>
+                    <p class="mb-0">Pisteitä saa sallituista vartalolyönneistä sekä vartaloon ja päähän osuvista potkuista; kiertävät tekniikat tuovat perusosumaa enemmän pisteitä. Ottelu perustuu etäisyyden hallintaan, ajoitukseen, harhautuksiin ja nopeisiin vastapotkuihin.</p>
+                </div>
+            </section>
+
+            <!-- Murskaus -->
+            <section id="murskaus" class="row g-4 align-items-center mb-4">
+                <div class="col-md-5">
+                    <img src="images/Breaking.jpeg" class="img-fluid rounded shadow" alt="Taekwondon murskaus kyokpa">
+                </div>
+                <div class="col-md-7">
+                    <h2 class="fw-bold mb-3">Murskaus (Kyokpa)</h2>
+                    <p>Murskauksessa testataan tekniikan osumatarkkuutta, nopeutta ja voimantuottoa rikkomalla puulautoja, uudelleenkäytettäviä muovilevyjä tai tiiliä käsi- ja jalkatekniikoilla. Harjoittelussa korostuu oikea osumapinta ja liike-energian vieminen kohteen läpi.</p>
+                    <p class="mb-0">Murskaus jakautuu tyypillisesti voimamurskaukseen (useampi levy kerralla), erikoistekniikkamurskaukseen (korkeat tai pyörivät hyppypotkut) ja nopeusmurskaukseen. Turvallinen suoritus edellyttää asteittaista etenemistä ja pitävää otetta levyjen pitäjiltä.</p>
+                </div>
+            </section>
+
+            <a href="index.html#osa-alueet" class="btn btn-outline-dark mt-3">&larr; Takaisin etusivulle</a>
+        </div>
+    </main>
+
+    <footer class="py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2026 Taekwondo-tietosivusto</p>
+            <small class="text-white-50">Toteutettu HTML5-, CSS3- ja Bootstrap 5.3 -tekniikoilla</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
